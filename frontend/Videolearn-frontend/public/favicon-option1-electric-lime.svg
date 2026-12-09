@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- OPTION 1: High-Luminance Electric Lime Squircle (1000% Tab Contrast) -->
+  <rect width="64" height="64" rx="16" fill="#D7F36A" />
+
+  <!-- Bold High-Contrast Carbon Forest Geometry (Optimized for 16px Grid) -->
+  <g transform="translate(6, 6) scale(0.52)">
+    <!-- Solid Rounded Play Triangle -->
+    <path
+      d="M 12 14 C 9 14, 7 16.5, 7 20 L 7 60 C 7 63.5, 9 66, 12 66 C 13.8 66, 15.5 65, 17 63.8 L 45 43.8 C 47.5 42, 47.5 38, 45 36.2 L 17 16.2 C 15.5 15, 13.8 14, 12 14 Z"
+      fill="#0B1B14"
+    />
+
+    <!-- Bold Thickened Circuit Branches -->
+    <path d="M 25 24 L 38 13 L 64 13" stroke="#0B1B14" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="74" cy="13" r="8" fill="#E65100" stroke="#0B1B14" stroke-width="3" />
+
+    <path d="M 46 26.5 L 68 26.5" stroke="#0B1B14" stroke-width="8" stroke-linecap="round" />
+
+    <path d="M 48 40 L 80 40" stroke="#0B1B14" stroke-width="8" stroke-linecap="round" />
+    <circle cx="89" cy="40" r="8" fill="#E65100" stroke="#0B1B14" stroke-width="3" />
+
+    <path d="M 46 53.5 L 68 53.5" stroke="#0B1B14" stroke-width="8" stroke-linecap="round" />
+
+    <path d="M 25 56 L 38 67 L 64 67" stroke="#0B1B14" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="74" cy="67" r="8" fill="#E65100" stroke="#0B1B14" stroke-width="3" />
+  </g>
+</svg>

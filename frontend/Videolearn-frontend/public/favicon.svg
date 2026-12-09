@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <!-- Rich forest background for maximum contrast on both dark and light browser tabs -->
+    <linearGradient id="fav-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142B22" />
+      <stop offset="100%" stop-color="#0A1813" />
+    </linearGradient>
+    <filter id="fav-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#000000" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <!-- High-Visibility Tactical Squircle with Bold Electric Lime Rim -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#fav-bg)" />
+  <rect x="2" y="2" width="60" height="60" rx="16" stroke="#D7F36A" stroke-width="3.5" />
+
+  <!-- Centered Youtubetolearn Brand Geometry -->
+  <g transform="translate(6, 6.5) scale(0.51)" filter="url(#fav-glow)">
+    <!-- Play Triangle: Solid Crisp White -->
+    <path
+      d="M 12 14 C 9 14, 7 16.5, 7 20 L 7 60 C 7 63.5, 9 66, 12 66 C 13.8 66, 15.5 65, 17 63.8 L 45 43.8 C 47.5 42, 47.5 38, 45 36.2 L 17 16.2 C 15.5 15, 13.8 14, 12 14 Z"
+      fill="#FFFFFF"
+    />
+
+    <!-- Circuit Traces & Bars: Bold High-Visibility Amber Gold (#FFA726) -->
+    <!-- Row 1: Top Angled -->
+    <path d="M 25 24 L 38 13 L 64 13" stroke="#FFA726" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="74" cy="13" r="7" fill="#FFFFFF" stroke="#FFA726" stroke-width="3" />
+
+    <!-- Row 2: Upper Bar -->
+    <path d="M 46 26.5 L 68 26.5" stroke="#FFA726" stroke-width="6.5" stroke-linecap="round" />
+
+    <!-- Row 3: Center Extended Trace -->
+    <path d="M 48 40 L 80 40" stroke="#FFA726" stroke-width="6.5" stroke-linecap="round" />
+    <circle cx="89" cy="40" r="7" fill="#FFFFFF" stroke="#FFA726" stroke-width="3" />
+
+    <!-- Row 4: Lower Bar -->
+    <path d="M 46 53.5 L 68 53.5" stroke="#FFA726" stroke-width="6.5" stroke-linecap="round" />
+
+    <!-- Row 5: Bottom Angled -->
+    <path d="M 25 56 L 38 67 L 64 67" stroke="#FFA726" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="74" cy="67" r="7" fill="#FFFFFF" stroke="#FFA726" stroke-width="3" />
+  </g>
+</svg>

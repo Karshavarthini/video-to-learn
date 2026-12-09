@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Youtubetolearn Favicon & Icon Enhancement Preview</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon-option1-electric-lime.svg" />
+  <style>
+    :root {
+      --bg: #0D1612;
+      --card-bg: #14231C;
+      --border: #1E382B;
+      --accent-lime: #D7F36A;
+      --accent-amber: #FFA726;
+      --text-main: #FFFFFF;
+      --text-muted: #8E9F94;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text-main);
+      padding: 40px 24px;
+      line-height: 1.5;
+    }
+    .header {
+      max-width: 900px;
+      margin: 0 auto 36px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-lime);
+      background: rgba(215, 243, 106, 0.12);
+      border: 1px solid rgba(215, 243, 106, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    p.sub { color: var(--text-muted); font-size: 15px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(215, 243, 106, 0.5);
+    }
+    .card.recommended {
+      border-color: var(--accent-lime);
+      box-shadow: 0 0 24px rgba(215, 243, 106, 0.15);
+    }
+    .badge-rec {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #0B1B14;
+      background: var(--accent-lime);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .card h3 { font-size: 18px; margin-bottom: 6px; }
+    .card p.desc { color: var(--text-muted); font-size: 13px; margin-bottom: 20px; min-height: 40px; }
+
+    /* Mock Chrome Tab Preview */
+    .tab-simulation {
+      background: #202124; /* Chrome Dark Tab Bar Color */
+      border-radius: 10px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      border: 1px solid #3c4043;
+    }
+    .tab-simulation.light {
+      background: #DEE1E6; /* Chrome Light Tab Bar Color */
+      border-color: #C0C4C8;
+    }
+    .tab-simulation.light .tab-title { color: #1F1F1F; }
+    .tab-title {
+      font-size: 12px;
+      color: #E8EAED;
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    /* Scale Row */
+    .scale-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      background: rgba(0,0,0,0.3);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: auto;
+    }
+    .scale-item {
+      text-align: center;
+    }
+    .scale-item span {
+      display: block;
+      font-size: 10px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      font-family: monospace;
+    }
+    img.ico {
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="tag">Design Lab • Tab Visibility Audit</div>
+    <h1>Youtubetolearn Favicon & Icon Enhancement</h1>
+    <p class="sub">Side-by-side comparison simulated in Chrome Dark & Light Tab Bars at true 16px, 32px, and 64px scales.</p>
+  </div>
+
+  <div class="grid">
+
+    <!-- CURRENT BASELINE -->
+    <div class="card">
+      <h3>Current Favicon (Baseline)</h3>
+      <p class="desc">Dark forest box with thin rim. Blends into Chrome's dark tab bar (#202124), causing low visibility.</p>
+      
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Dark Tab (Current Issue):</div>
+      <div class="tab-simulation">
+        <img src="/favicon.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div class="scale-row">
+        <div class="scale-item">
+          <img src="/favicon.svg" width="16" height="16" class="ico" />
+          <span>16px (Tab)</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon.svg" width="32" height="32" class="ico" />
+          <span>32px (Retina)</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon.svg" width="64" height="64" class="ico" />
+          <span>64px</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- OPTION 1 -->
+    <div class="card recommended">
+      <span class="badge-rec">RECOMMENDED</span>
+      <h3>1. Electric Lime High-Luminance Badge</h3>
+      <p class="desc">Inverts the container: Vivid #D7F36A Lime with deep carbon forest logo. Pops instantly across 50+ open tabs.</p>
+      
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Dark Tab Preview:</div>
+      <div class="tab-simulation">
+        <img src="/favicon-option1-electric-lime.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Light Tab Preview:</div>
+      <div class="tab-simulation light">
+        <img src="/favicon-option1-electric-lime.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div class="scale-row">
+        <div class="scale-item">
+          <img src="/favicon-option1-electric-lime.svg" width="16" height="16" class="ico" />
+          <span>16px (Tab)</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option1-electric-lime.svg" width="32" height="32" class="ico" />
+          <span>32px</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option1-electric-lime.svg" width="64" height="64" class="ico" />
+          <span>64px</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- OPTION 2 -->
+    <div class="card">
+      <h3>2. Floating Pure Neon Glyph</h3>
+      <p class="desc">No bounding box. Bold pure-white Play triangle + glowing amber neural circuits float cleanly without dark borders.</p>
+      
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Dark Tab Preview:</div>
+      <div class="tab-simulation">
+        <img src="/favicon-option2-floating-glyph.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Light Tab Preview:</div>
+      <div class="tab-simulation light">
+        <img src="/favicon-option2-floating-glyph.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div class="scale-row">
+        <div class="scale-item">
+          <img src="/favicon-option2-floating-glyph.svg" width="16" height="16" class="ico" />
+          <span>16px (Tab)</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option2-floating-glyph.svg" width="32" height="32" class="ico" />
+          <span>32px</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option2-floating-glyph.svg" width="64" height="64" class="ico" />
+          <span>64px</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- OPTION 3 -->
+    <div class="card">
+      <h3>3. Tactical Obsidian + Heavy 5px Neon Rim</h3>
+      <p class="desc">Maintains the dark badge identity, but adds an ultra-thick 5px Electric Lime rim that acts like a crisp beacon.</p>
+      
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Dark Tab Preview:</div>
+      <div class="tab-simulation">
+        <img src="/favicon-option3-neon-frame.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div class="scale-row">
+        <div class="scale-item">
+          <img src="/favicon-option3-neon-frame.svg" width="16" height="16" class="ico" />
+          <span>16px (Tab)</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option3-neon-frame.svg" width="32" height="32" class="ico" />
+          <span>32px</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option3-neon-frame.svg" width="64" height="64" class="ico" />
+          <span>64px</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- OPTION 4 -->
+    <div class="card">
+      <h3>4. Video-to-Book Knowledge Fusion</h3>
+      <p class="desc">Brand-new conceptual icon: Play button core smoothly unfolds into fanned knowledge pages & neural circuit nodes.</p>
+      
+      <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 6px;">Chrome Dark Tab Preview:</div>
+      <div class="tab-simulation">
+        <img src="/favicon-option4-video-to-book.svg" width="16" height="16" class="ico" />
+        <span class="tab-title">Youtubetolearn - Turn Videos Into Knowledge</span>
+      </div>
+
+      <div class="scale-row">
+        <div class="scale-item">
+          <img src="/favicon-option4-video-to-book.svg" width="16" height="16" class="ico" />
+          <span>16px (Tab)</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option4-video-to-book.svg" width="32" height="32" class="ico" />
+          <span>32px</span>
+        </div>
+        <div class="scale-item">
+          <img src="/favicon-option4-video-to-book.svg" width="64" height="64" class="ico" />
+          <span>64px</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
